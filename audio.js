@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', function () {
     container.addEventListener('click', function () {
       const audio = this.querySelector('audio');
 
-      // Pause all other audio elements except the one clicked
+      // Hide all other audio elements except the one clicked
       movieContainers.forEach(function (otherContainer) {
         const otherAudio = otherContainer.querySelector('audio');
         if (otherAudio !== audio && !otherAudio.paused) {
@@ -14,15 +14,13 @@ document.addEventListener('DOMContentLoaded', function () {
         }
       });
 
-      // If audio is paused or not already playing, play it
+      // Toggle the display class of the audio element
+      audio.classList.toggle('d-none');
       if (audio.paused) {
         audio.play();
       } else {
         audio.pause();
       }
-
-      // Toggle the display of the audio element
-      audio.classList.toggle('d-none');
     });
   });
 });
