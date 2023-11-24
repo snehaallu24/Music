@@ -39,3 +39,5 @@ Apna[[:space:]]Bana[[:space:]]Le[[:space:]]Bhediya[[:space:]]320[[:space:]]Kbps.
 Chaleya[[:space:]]Jawan[[:space:]]320[[:space:]]Kbps(1).mp3 filter=lfs diff=lfs merge=lfs -text
 Heeriye[[:space:]]Arijit[[:space:]]Singh[[:space:]]320[[:space:]]Kbps.mp3 filter=lfs diff=lfs merge=lfs -text
 Tum[[:space:]]Kya[[:space:]]Mile[[:space:]]Rocky[[:space:]]Aur[[:space:]]Rani[[:space:]]Kii[[:space:]]Prem[[:space:]]Kahaani[[:space:]]320[[:space:]]Kbps.mp3 filter=lfs diff=lfs merge=lfs -text
+chagoda.mp3 filter=lfs diff=lfs merge=lfs -text
+lambiyaan.mp3 filter=lfs diff=lfs merge=lfs -text
