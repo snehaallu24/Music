@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // Toggle the display of the audio element
         if (getComputedStyle(audio).display === 'none') {
-          audio.style.display = 'block';
+          audio.style.display = 'inline';
           audio.play();
         } else {
           audio.style.display = 'none';
