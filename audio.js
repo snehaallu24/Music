@@ -13,20 +13,20 @@ document.addEventListener('DOMContentLoaded', function () {
           const otherAudio = otherContainer.querySelector('audio');
           if (otherAudio !== audio && !otherAudio.paused) {
             otherAudio.pause();
-            otherAudio.style.display = 'none'; // Hide other audio elements
+            otherAudio.classList.add('d-none'); // Hide other audio elements
           }
         });
 
-        // Toggle the display of the audio element
-        if (audio.style.display === 'block') {
-          audio.pause();
-          audio.style.display = 'none';
-        } else {
-          audio.style.display = 'block';
+        // Toggle the display class of the audio element
+        audio.classList.toggle('d-none');
+        if (audio.paused) {
           audio.play();
+        } else {
+          audio.pause();
         }
       });
     });
+
 
   searchBar.addEventListener('input', function() {
         const searchText = searchBar.value.toLowerCase();
