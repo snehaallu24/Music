@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function () {
   const searchBar = document.getElementById('searchBar');
-    const songNames = document.querySelectorAll('h1[style="font-size: 28px;"]');
-    const descriptions = document.querySelectorAll('p[style="font-size: 20px;"]');
+    const songNames = document.querySelectorAll('.title');
+    const descriptions = document.querySelectorAll('.description');
   const movieContainers = document.querySelectorAll('.movie');
 
   movieContainers.forEach(function (container) {
