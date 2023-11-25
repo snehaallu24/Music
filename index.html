@@ -47,6 +47,26 @@
           border-top-left-radius: 11px;
           border-top-right-radius: 11px;
         }
+      /* Define initial font sizes */
+.title {
+    font-size: 28px;
+}
+
+.description {
+    font-size: 20px;
+}
+
+/* Media query for smaller screens (adjust as needed) */
+@media (max-width: 767px) {
+    .title {
+        font-size: 20px; /* Adjust font size for smaller screens */
+    }
+
+    .description {
+        font-size: 12px; /* Adjust font size for smaller screens */
+    }
+}
+
     </style>
 </head>
 <body>
@@ -142,8 +162,8 @@
             <img src="https://i.ytimg.com/vi/7cPvRJ92e50/mqdefault.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Heeriye</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1 class="title">Heeriye</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="Heeriye Arijit Singh 320 Kbps.mp3" type="audio/mp3" />
@@ -158,8 +178,8 @@
             <img src="https://i.pinimg.com/originals/24/ea/ea/24eaea94a992b462b99f64aec083bd7e.png" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Chaleya</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1 class="title">Chaleya</h1>
+            <p class="description">Description</p>
             <div>
             <audio controls class="d-none" id="audio">
                 <source src="Chaleya Jawan 320 Kbps(1).mp3" type="audio/mp3" />
