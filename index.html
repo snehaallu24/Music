@@ -47,17 +47,7 @@
           border-top-left-radius: 11px;
           border-top-right-radius: 11px;
         }
-      /* Define initial font sizes */
-.title {
-    font-size: 28px;
-}
-
-.description {
-    font-size: 20px;
-}
-
-/* Media query for smaller screens (adjust as needed) */
-@media (max-width: 767px) {
+        @media (max-width: 767px) {
     .title {
         font-size: 20px; /* Adjust font size for smaller screens */
     }
@@ -66,11 +56,24 @@
         font-size: 12px; /* Adjust font size for smaller screens */
     }
 }
+/* Default styles for the audio tag */
+audio {
+    width: 100%; /* Set the audio tag to take the full width */
+}
 
+/* Media query for smaller screens (adjust as needed) */
+@media (max-width: 767px) {
+    audio {
+        width: 80%; /* Adjust the width for smaller screens */
+        max-width: 300px; /* Set a maximum width for better mobile view */
+        margin: 0 auto; /* Center the audio tag */
+    }
+}
+      /* Define initial font sizes */
     </style>
 </head>
 <body>
-  <div>
+  
     <video autoplay muted loop id="myVideo">
         <source src="neon1.mp4.mp4" type="video/mp4">
      </video>
@@ -162,8 +165,8 @@
             <img src="https://i.ytimg.com/vi/7cPvRJ92e50/mqdefault.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Heeriye</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1 class="title">Heeriye</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="Heeriye Arijit Singh 320 Kbps.mp3" type="audio/mp3" />
@@ -178,8 +181,8 @@
             <img src="https://i.pinimg.com/originals/24/ea/ea/24eaea94a992b462b99f64aec083bd7e.png" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Chaleya</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1 class="title">Chaleya</h1>
+            <p class="description">Description</p>
             <div>
             <audio controls class="d-none" id="audio">
                 <source src="Chaleya Jawan 320 Kbps(1).mp3" type="audio/mp3" />
@@ -195,8 +198,8 @@
             <img src="https://m.timesofindia.com/photo/96027287/size-75010/96027287.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Apna Bana Le</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1 class="title">Apna Bana Le</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="Apna Bana Le Bhediya 320 Kbps.mp3" type="audio/mp3" />
@@ -211,8 +214,8 @@
             <img src="https://images.fwdlife.in/2023/07/Feature-Image.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Tum Kya Mile</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1 class="title">Tum Kya Mile</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="Tum Kya Mile Rocky Aur Rani Kii Prem Kahaani 320 Kbps.mp3" type="audio/mp3" />
@@ -232,8 +235,8 @@
             <img src="https://naasongsmix.com/wp-content/uploads/2022/06/rj.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Ranjha</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1  class="title">Ranjha</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="ranjha1.mp3" type="audio/mp3" />
@@ -248,8 +251,8 @@
             <img src="https://i.ytimg.com/vi/asYxxtiWUyw/maxresdefault.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Chogada</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1  class="title">Chogada</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="chagoda.mp3" type="audio/mp3" />
@@ -264,8 +267,8 @@
             <img src="https://cdn.bollywoodbubble.com/wp-content/uploads/2021/07/raatan-lambiyan-song-shershaah-1.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">Raatan Lambiyaan</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1  class="title">Raatan Lambiyaan</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="lambiyaan.mp3" type="audio/mp3" />
@@ -280,8 +283,8 @@
             <img src="https://static.mirchi.in/thumb/imgsize-39216,msid-104845503,width-800,height-450,resizemode-1/104845503.jpg" style="width: 100%;" alt="" class="song">
         </div>
         <div class="p-3">
-            <h1 style="font-size: 28px;">I Am Scared</h1>
-            <p style="font-size: 20px;">Description</p>
+            <h1  class="title">I Am Scared</h1>
+            <p class="description">Description</p>
   
             <audio controls class="d-none" id="audio">
                 <source src="leo.mp3" type="audio/mp3" />
