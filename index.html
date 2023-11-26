@@ -76,6 +76,54 @@
                     margin: 0 auto; 
                 }
             }
+      .container1 {
+      height: 340px;
+      width: 300px;
+      margin: 0 auto;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-image: url('https://dm0qx8t0i9gc9.cloudfront.net/watermarks/image/rDtN98Qoishumwih/colorful-musical-notes-wave-background_zkTcaoOd_SB_PM.jpg');
+      background-size: cover;
+      border: 1px solid #cccccc;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 35px;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #cccccc;
+      border-radius: 3px;
+      box-sizing: border-box;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+    }
+    
+    input[type="submit"]:hover {
+      background-color: #45a049;
+    }
+    .card1{
+        margin-top: 90px;
+    }
+    .message {
+      text-align: center;
+      color: red;
+    }
     </style>
 </head>
 <body>
@@ -96,7 +144,7 @@
             <div class="collapse navbar-collapse ml-auto" id="navbarNavAltMarkup">
               <div class="navbar-nav ml-auto">
                 <a class="nav-link active text-white" href="#">Home <span class="sr-only">(current)</span></a>
-                <a class="nav-link text-white" href="#">LogIn</a>
+                <a class="nav-link text-white" data-toggle="modal" data-target="#exampleModal" href="#">LogIn</a>
                 <a class="nav-link text-white" href="#">SignUp</a>
                 <a class="nav-link text-white" href="#">PlayList</a>
                 <a class="nav-link text-white" href="#">About</a>
@@ -106,6 +154,35 @@
             </div>
           </nav>
     </div>
+
+<!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Login Here</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="container1">
+    <h2>Login</h2>
+    <form action="" method="POST" onsubmit="return validateLogin();" name="loginForm">
+    <div class="card1">
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <input type="submit" value="Login">
+      </div>
+    </form>
+  </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
     <div>
         <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
             <ol class="carousel-indicators">
