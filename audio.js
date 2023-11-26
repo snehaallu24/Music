@@ -1,3 +1,24 @@
+function validateLogin() {
+    var username = document.forms["loginForm"]["username"].value;
+    var password = document.forms["loginForm"]["password"].value;
+
+    if (username === "" || password === "") {
+      alert("Please enter both username and password");
+      return false;
+    }
+    
+    // Your login validation logic goes here
+    // For example:
+    if (username !== "admin" || password !== "password") {
+      alert("Incorrect username or password");
+      return false;
+    }
+
+    return true;
+}
+
+
+
 document.addEventListener('DOMContentLoaded', function () {
     const searchBar = document.getElementById('searchBar');
     const movieContainers = document.querySelectorAll('.movie');
