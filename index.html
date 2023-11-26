@@ -125,6 +125,33 @@
       text-align: center;
       color: red;
     }
+    .song-item {
+      margin-bottom: 10px;
+      padding: 10px;
+      background-color: #ffffff;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .song-item img {
+      width: 50px;
+      height: 50px;
+      margin-right: 10px;
+    }
+
+    .song-details {
+      flex-grow: 1;
+    }
+
+    .song-title {
+      font-weight: bold;
+      margin: 0 0 5px 0;
+    }
+
+    .song-artist {
+      font-size: 14px;
+      color: #666666;
+      margin: 0;
+    }
     </style>
 </head>
 <body>
@@ -147,7 +174,7 @@
                 <a class="nav-link active text-white" href="#">Home <span class="sr-only">(current)</span></a>
                 <a class="nav-link text-white" data-toggle="modal" data-target="#exampleModal1" href="#">LogIn</a>
                 <a class="nav-link text-white" data-toggle="modal" data-target="#exampleModal2" href="#">SignUp</a>
-                <a class="nav-link text-white" href="#">PlayList</a>
+                <a class="nav-link text-white" data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBackdrop" aria-controls="offcanvasWithBackdrop" href="#">PlayList</a>
                 <a class="nav-link text-white" href="#">About</a>
                 <a class="nav-link text-white" href="#">Settings</a>
                 <a class="nav-link text-white" href="#">Downloads</a>
@@ -207,6 +234,44 @@
           </div>
       </div>
 </div>
+    
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasWithBackdrop" aria-labelledby="offcanvasWithBackdropLabel">
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasWithBackdropLabel">Offcanvas with backdrop</h5>
+          <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+          <div class="container playlist">
+  <div class="py-4">
+    <h2 class="text-center">My Playlist</h2>
+    <ul class="list-unstyled song-list">
+      <li class="song-item row">
+        <img src="song1.jpg" alt="Song 1" class="col-2 col-md-1">
+        <div class="song-details col-10 col-md-11">
+          <p class="song-title">Song Title 1</p>
+          <p class="song-artist">Artist 1</p>
+        </div>
+      </li>
+      <li class="song-item row">
+        <img src="song2.jpg" alt="Song 2" class="col-2 col-md-1">
+        <div class="song-details col-10 col-md-11">
+          <p class="song-title">Song Title 2</p>
+          <p class="song-artist">Artist 2</p>
+        </div>
+      </li>
+      <li class="song-item row">
+        <img src="song3.jpg" alt="Song 3" class="col-2 col-md-1">
+        <div class="song-details col-10 col-md-11">
+          <p class="song-title">Song Title 3</p>
+          <p class="song-artist">Artist 3</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>
+        </div>
+      </div>
+    
     <div>
         <div id="carouselExampleCaptions" class="carousel slide" data-ride="carousel">
             <ol class="carousel-indicators">
@@ -262,7 +327,7 @@
             </h1>
             </div>        
             <div class="col-sm-12 col-md-3">
-                    <div class="shadow-lg bg-light movie">
+        <div class="shadow-lg bg-light movie">
         <div>
             <img src="https://i.ytimg.com/vi/7cPvRJ92e50/mqdefault.jpg" style="width: 100%;" alt="" class="song">
         </div>
