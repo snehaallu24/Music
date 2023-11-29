@@ -214,6 +214,16 @@ audio {
   width: 100%;
   margin-top: 10px;
 }
+      .container2 {
+      margin: 0 auto;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-image: url('https://dm0qx8t0i9gc9.cloudfront.net/watermarks/image/rDtN98Qoishumwih/colorful-musical-notes-wave-background_zkTcaoOd_SB_PM.jpg');
+      background-size: cover;
+      border: 1px solid #cccccc;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    }
     </style>
 </head>
 <body>
@@ -310,7 +320,7 @@ audio {
               <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
                 <div class="modal-dialog">
                        
-                <div class="modal-content container1">
+                <div class="modal-content container2">
           
             <div class="">
               <div class="mt-3 ml-auto">
@@ -495,7 +505,9 @@ audio {
             <audio controls class="d-none" id="audio">
                 <source src="ranjha1.mp3" type="audio/mp3" />
             </audio>
-            <button onclick="addToPlaylist()">Add to Playlist</button>
+            <!-- Assuming you have an icon element with the class 'love-icon' -->
+            <i class="fa fa-heart love-icon" onclick="togglePlaylist()"></i>
+
         </div>
 
     </div>
