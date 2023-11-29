@@ -191,6 +191,28 @@
         background-size: 1920px 1080px; /* Set the specific dimensions */
     }
 }
+
+      main {
+  padding: 20px 0;
+}
+
+.playlist {
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.song1 {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
     </style>
 </head>
 <body>
@@ -287,42 +309,33 @@
               <div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
                 <div class="modal-dialog">
                        
-                           <div class="modal-content">
-                             <div class="container playlist">
-                               <div class="m-auto">
-                    <button type="button" class="close mb-auto" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                      </button>
-                  </div>
-                  <div class="m-4">
-                      <h2>Play List</h2>
-                  </div>
-              <div class="py-4">
-              <ul class="list-unstyled song-list">
-                <li class="song-item row">
-                  <img src="song1.jpg" alt="Song 1" class="col-2 col-md-1">
-                  <div class="song-details col-10 col-md-11">
-                    <p class="song-title">Song Title 1</p>
-                    <p class="song-artist">Artist 1</p>
-                  </div>
-                </li>
-                <li class="song-item row">
-                  <img src="song2.jpg" alt="Song 2" class="col-2 col-md-1">
-                  <div class="song-details col-10 col-md-11">
-                    <p class="song-title">Song Title 2</p>
-                    <p class="song-artist">Artist 2</p>
-                  </div>
-                </li>
-                <li class="song-item row">
-                  <img src="song3.jpg" alt="Song 3" class="col-2 col-md-1">
-                  <div class="song-details col-10 col-md-11">
-                    <p class="song-title">Song Title 3</p>
-                    <p class="song-artist">Artist 3</p>
-                  </div>
-                </li>
-              </ul>
-            </div>
-          </div>
+                <div class="modal-content">
+                   <main>
+    <div class="container">
+      <section class="playlist">
+        <h2>Playlist</h2>
+        <div class="song1">
+          <h3>Song Title 1</h3>
+          <p>Artist: Singer Name</p>
+          <audio controls>
+            <source src="song1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+
+        <div class="song1">
+          <h3>Song Title 2</h3>
+          <p>Artist: Singer Name</p>
+          <audio controls>
+            <source src="song2.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+
+        <!-- Add more songs as needed -->
+      </section>
+    </div>
+  </main>
                     </div>
                 </div>
           </div>
