@@ -48,3 +48,6 @@ memories.mp3 filter=lfs diff=lfs merge=lfs -text
 peaches.mp3 filter=lfs diff=lfs merge=lfs -text
 Ordinary[[:space:]]Person.mp3 filter=lfs diff=lfs merge=lfs -text
 radhe.mp3 filter=lfs diff=lfs merge=lfs -text
+calling.mp3 filter=lfs diff=lfs merge=lfs -text
+ilahi.mp3 filter=lfs diff=lfs merge=lfs -text
+Sanchari.mp3 filter=lfs diff=lfs merge=lfs -text
